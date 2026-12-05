@@ -1,0 +1,112 @@
+img{
+    transition: .5s;
+}
+img:hover{
+    transition: .5s;
+    transform: scale(105%);
+}
+h1{
+    color: #3b8ab7;
+    font-size: 50px;
+    transition: .5s;
+}
+h1:hover{
+    font-size: 55px;
+    transition: .5s;
+}
+.hrvalores{
+    width: 60%;
+    color: #1F4E79;
+    height: 5px;
+    background-color: #1F4E79;
+    border-radius: 20px;
+    transition: .5s;
+}
+.hrvalores:hover{
+    width: 90%;
+    transition: .5s;
+}
+/* Quienes somos */
+.contenedor-nosotros {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.quienes-somos {
+    flex: 1;
+    text-align: left;
+}
+
+.img-nosotros {
+    flex: 1;
+    text-align: center;
+}
+
+.img-nosotros img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+    .contenedor-nosotros {
+        flex-direction: column;
+        gap: 20px;
+        padding: 15px;
+    }
+
+    .quienes-somos,
+    .img-nosotros {
+        width: 100%;
+    }
+
+    .img-nosotros img {
+        max-width: 100%;
+    }
+}
+
+/* MISION VISION OBJETIVO*/
+
+.contenedor-misiob{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+}
+@media (max-width: 600px){
+    .contenedor-misiob{
+        flex-direction: column;
+        gap: 20px;
+        padding: 15px;
+    }
+}
+
+/* VALORES INSTITUCIONALES */
+.contenedor-valores{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+}
+@media (max-width: 600px){
+    .contenedor-valores{
+        flex-direction: column;
+        gap: 20px;
+        padding: 15px;
+    }
+}
